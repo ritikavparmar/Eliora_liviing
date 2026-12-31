@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Document</title>
+    <style>
+        .b1 {
+            color: #517002 !important;
+        }
+
+        .v1 {
+            color: #065727;
+            margin-top: 3%;
+        }
+
+        .c1 {
+            background-color: #065727 !important;
+            color: white;
+        }
+
+        .c2 {
+            color: #065727;
+        }
+
+        .body {
+            background-color: rgb(247, 245, 243);
+        }
+
+        .v3 {
+            font-family: ui-sans-serif;
+            font-weight: bold;
+            font-size: 74px;
+        }
+
+        .v2 {
+            font-family: ui-monospace;
+            font-size: 68px;
+        }
+
+        .im1 {
+            width: 117%;
+            margin-top: 7%;
+            margin-left: -13%;
+
+        }
+
+        .x1 {
+            background-color: #065727;
+            margin-top: 3%;
+        }
+
+        .im2 {
+            color: pink;
+            width: 8%;
+            font-size: x-large;
+
+        }
+
+        .x2 {
+            color: white;
+        }
+
+        .y1 {
+            color: pink;
+            width: 8%;
+            font-size: x-large;
+        }
+
+        .x3 {
+            color: white;
+        }
+
+        .t1 {
+            color: pink;
+            width: 8%;
+            font-size: x-large;
+        }
+
+        .l {
+            color: white;
+        }
+
+        .w1 {
+            color: pink;
+            width: 8%;
+            font-size: x-large;
+        }
+
+        .j {
+            color: white;
+        }
+
+        .r {
+            padding-top: 14%;
+            color: #065727;
+        }
+
+        .u1 {
+            color: #065727;
+            font-size: small;
+        }
+
+        .s1 {
+            background-color: pink;
+            color: #065727;
+            padding: 5%;
+        }
+
+        .s2 {
+            background-color: lightgreen;
+            color: #065727;
+            padding: 5%;
+        }
+
+        .s3 {
+            background-color: lightgray;
+            color: #065727;
+            padding: 5%;
+            height: 252px;
+        }
+
+        .z1 {
+            color: #065727;
+        }
+
+        .sec3 {
+            font-size: 85px;
+            font-family: inherit;
+            color: #065727;
+        }
+
+        .third2 {
+            font-size: 50px;
+            font-family: inherit;
+            color: white;
+        }
+
+        .cntform {
+            background-color: pink;
+            padding: 5%;
+        }
+
+        .ft {
+            background-color: #065727;
+        }
+
+        .bbt1 {
+            background-color: #065727;
+
+        }
+
+        .mm {
+            background-color: pink;
+            padding: 2%;
+        }
+
+        .nn {
+            font-size: 50px;
+            font-family: inherit;
+            color: #065727;
+        }
+
+        .ftl {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ftcnt {
+            color: pink;
+        }
+
+        .cll {
+            font-size: 50px;
+            font-family: inherit;
+            color: #065727;
+        }
+
+        .nnl {
+            color: #065727;
+        }
+        .nav2
+        {
+            display: none;
+        }
+        @media (max-width:480px) {
+            .s2 {
+                margin-top: 3%;
+            }
+
+            .s3 {
+                margin-top: 3%;
+            }
+
+            .bxz {
+                margin-top: 2%;
+            }
+
+            .vn {
+                margin-top: -2px;
+            }
+            .nav2{
+                display: block;
+            }
+            .nav1{
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- this is pc nav-->
+    <div class="container nav1">
+        <ul class="nav justify-content-center mt-2">
+            <li class="nav-item">
+                <a class=" nav-link b1" aria-current="page" href="#"><b>Home</b></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link b1" href="#"><b>About</b></a>
+            </li>
+            <img src="logo.png" alt="" text-end lo width="10%" class="mx-5">
+            <li class="nav-item">
+                <a class="nav-link b1" href="#"><b>Services</b></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link b1" href="#frm"><b>Contact</b></a>
+            </li>
+        </ul>
+    </div>
+    <!--- this is mobile nav-->
+    <nav class="navbar lg:navbar-expand bg-1 fg-2 nav2">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"> <img src="logo.png" alt="" text-end lo width="85px"></a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarNavMenuLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-expanded="false" href="#frm">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row mt-5">
+            <div class="md:col-6 v1">
+                <h5 class="m-0"><span>ELIORA LIVING</span> <span>DESKTOP 3D PRINTER</span></h5>
+                <h1 class="v3">Ideas take</h1>
+                <h1 class="v2">shape.</h1>
+                <p>Meet Eliora Living,a compact 3D printing for<br>
+                    turning digital designs into detailed prototypes,<br>
+                    useful parts and everyday objects.</p>
+                <button type="button" class="btn-solid c1">Explore Eliora Living &#8599;</button>
+                <button type="button" class="btn btn-link c2">Our services &#8599;</button>
+            </div>
+            <div class="md:col-6">
+                <img src="logo 3D.png" alt="" class="im1 rounded">
+            </div>
+        </div>
+    </div>
+
+    <!--  about secstion----------->
+    <div class="x1">
+        <div class="container">
+            <div class="row">
+                <div class="md:col-3 text-center py-5">
+                    <i class="fa-solid fa-box im2 mt-4"></i>
+                    <h5 class="x2">256x256x256</h5>
+                    <p class="x2">build volume(mm)</p>
+                </div>
+                <div class="md:col-3 text-center py-5">
+                    <i class="fa-regular fa-clock y1 mt-4"></i>
+                    <h5 class="x3">500mm/s</h5>
+                    <p class="x3">max print speed</p>
+                </div>
+                <div class="md:col-3 text-center py-5">
+                    <i class="fa-solid fa-layer-group t1 mt-4"></i>
+                    <h5 class="l">0.1mm</h5>
+                    <p class="l">Min layer height</p>
+                </div>
+                <div class="md:col-3 text-center py-5">
+                    <i class="fa-solid fa-qrcode w1 mt-4"></i>
+                    <h5 class="j">Automatic</h5>
+                    <p class="j">Bed leveling</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!----------------------------->
+    <div class="container">
+        <div class="row">
+            <div class="md:col-6 v1">
+                <h6 class="bxz">INSIDE ELIORA LIVING</h6>
+                <h1 class="v3">Details <span class="vn">you can feel.</span></h1>
+                <h4>Start with a level bed</h4>
+                <p>Automatic leveling checks the print surface<br>
+                    before the nozzle lays down the first layer.
+                </p>
+                <button type="button" class="btn-solid c1">Request printer pricing &#8599;</button>
+            </div>
+            <div class="md:col-6 r">
+                <h4>Choose your finish</h4>
+                <p>use fine layers for curved suefaces like the spiral<br>
+                    vase,or thicker layers for a quick test fit
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <p class="u1 mt-5 fs-6 text-center">STUDIO SERVICES</p>
+        <h1 class="sec3">What can we make?</h1>
+        <div class="row mt-5 py-5">
+            <div class="md:col-4">
+                <div class="s1 rounded">
+                    <i class="fa-solid fa-pen-nib py-5"></i>
+                    <h3><b>3D modeling</b></h3>
+                    <p>Send a sketch and key dimensions.We'll<br>create a printable model and share a preview<br>for
+                        your review.</p>
+                    <button type="button" class="btn-text theme-primary z1">Get a quote &#8599;</button>
+                </div>
+            </div>
+            <div class="md:col-4">
+                <div class="s2 rounded">
+                    <i class="fa-solid fa-print py-5"></i>
+                    <h3><b>Custom printing</b></h3>
+                    <p>Bring an STL or 3MF file. We'll help you<br>choose a material, color and layer height for<br>your
+                        part.</p>
+                    <button type="button" class="btn-text theme-primary z1">Get a quote &#8599;</button>
+                </div>
+            </div>
+            <div class="md:col-4">
+                <div class="s3 rounded">
+                    <i class="fa-solid fa-box py-5"></i>
+                    <h3><b>Small batches</b></h3>
+                    <p>check the fit and finish of a sample before<br>we print the rest of your order.</p>
+                    <button type="button" class="btn-text theme-primary z1 mt-5">Get a quote &#8599;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="x1">
+        <div class="container py-5">
+            <h1 class="third2">Plannig a Project ?</h1>
+            <p class="fg-white pt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe vitae consequatur
+                harum, quaerat
+                dignissimos libero repudiandae at? Ut autem nam quaerat ullam est quos architecto, optio praesentium
+                saepe, voluptate at?</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row mt-5">
+            <div class="md:col-6 v1 mt-5">
+                <h6 class="nnl">CONTACT FORM</h6>
+                <h1 class="cll"><b>Let's talk<br>printing.</b></h1>
+                <p>Meet Eliora Living,a compact 3D printing for<br>
+                    turning digital designs into detailed prototypes,<br>
+                    useful parts and everyday objects.</p>
+            </div>
+            <div class="md:col-6 mt-2" id="frm">
+                <div class="cntform rounded">
+                    <div class="form-field">
+                        <label for="exampleFormControlInput1" class="form-label">Your Name</label>
+                        <input type="text" class="form-control" id="exampleFormControlInput1">
+
+                        <label for="exampleFormControlInput1" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="exampleFormControlInput1">
+
+                        <label for="exampleFormControlSelect2" class="form-label">Example select</label>
+                        <select class="form-control" id="exampleFormControlSelect2">
+                            <option>Choose one…</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+
+                        <label for="sizesTextareaLarge" class="form-label">Large textarea</label>
+                        <textarea class="form-control form-control-lg" id="sizesTextareaLarge"
+                            placeholder="Large textarea" aria-label="Large textarea example"></textarea>
+
+                        <label for="exampleFormControlSelect2" class="form-label">Lorem ipsum dolor sit amet.</label>
+                        <button type="button" class="btn-solid c1">Explore Eliora Living &#8599;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="ft mt-3">
+        <div class="container">
+            <div class="bbt1 py-5">
+                <div class="mm mt-5 rounded">
+                    <h1 class="nn">Ready to print?</h1>
+                    <button type="button" class="btn-solid c1"><b>Get a quote</b> &#8599;</button>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="md:col-3 fg-white">
+                    <h4 class="fg-white mt-3">ELIORA LIVING</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>Provident aliquam voluptatum sunt.
+                    </p>
+                </div>
+                <div class="md:col-3 fg-white">
+                    <label class="ftcnt py-3">EXPLORE</label>
+                    <ul class="ftl">
+                        <li class="pb-3">Home</li>
+                        <li class="pb-3">About</li>
+                        <li class="pb-3">services</li>
+                        <li class="pb-3">Contact</li>
+                    </ul>
+                </div>
+                <div class="md:col-3 fg-white">
+                    <lable class="ftcnt py-3">SERVICES</lable>
+                    <ul class="ftl">
+                        <li class="pb-3">3D modleing</li>
+                        <li class="pb-3">Custom printing</li>
+                        <li class="pb-3">Small batches</li>
+                    </ul>
+                </div>
+                <div class="md:col-3 fg-white">
+                    <lable class="ftcnt py-3">GET IN TOUCH</lable>
+                    <ul class="ftl">
+                        <li class="pb-3">hello@forma.exmaple &#8599;</li>
+                        <li class="pb-3">Printer inquiries &#8599;</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="fg-white pb-3">2026 Ritika</p>
+        </div>
+    </footer>
+</body>
+
+</html>
